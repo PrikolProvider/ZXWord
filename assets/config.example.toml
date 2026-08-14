@@ -1,0 +1,13 @@
+# ZXWord — example config
+# Copy to ~/.config/zxword/config.toml
+
+[general]
+font = "slant"            # Standard | Slant | Doom | ANSI Shadow
+                          # drop your own .flf fonts into ~/.config/zxword/fonts/
+prompt = "Enter a word: "
+
+[display]
+color = "random"          # text color: hex (#00ff00) | "random" | "rainbow"
+background = "none"       # terminal background: hex (#111111) or "none"
+animation = "none"        # none | bounce | wave | pulse | rainbow
+speed = 20                # frames per second

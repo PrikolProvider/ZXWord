@@ -1,0 +1,12 @@
+[package]
+name = "zxword"
+version = "0.1.0"
+edition = "2021"
+description = "fun terminal program for rices: type a word, watch it blast across the screen in big ASCII art"
+license = "MIT"
+
+[dependencies]
+crossterm = "0.28"
+figlet-rs = "0.1"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
