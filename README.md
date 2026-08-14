@@ -28,7 +28,6 @@ shows it right inside the terminal — perfect for ricing, screenshots, or showi
 ## Screenshots
 
 ![autumn](screenshots/autumn.png)
-![edward](screenshots/edward.png)
 ![linuh](screenshots/linuh.png)
 ![rmrf](screenshots/rmrf.png)
 

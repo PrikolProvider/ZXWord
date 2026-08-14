@@ -29,7 +29,6 @@ ASCII-буквы и показывает его прямо в терминале
 ## Скриншоты
 
 ![autumn](screenshots/autumn.png)
-![edward](screenshots/edward.png)
 ![linuh](screenshots/linuh.png)
 ![rmrf](screenshots/rmrf.png)
 
