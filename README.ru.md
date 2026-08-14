@@ -63,6 +63,16 @@ cargo install --git https://github.com/PrikkolProvider/zxword
 
 Всё — команда `zxword` теперь доступна в PATH.
 
+**Нет Rust? Скачай готовый бинарь** со страницы [Releases](../../releases/latest):
+
+```bash
+wget https://github.com/PrikkolProvider/zxword/releases/latest/download/zxword-x86_64-linux.tar.gz
+tar -xzf zxword-x86_64-linux.tar.gz
+./zxword                    # нужен только Linux-терминал с truecolor
+```
+
+Всё, что нужно — терминал с поддержкой truecolor, Rust не нужен.
+
 ## Как запускать
 
 Самый простой способ — просто запусти и введи слово:
